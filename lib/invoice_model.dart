@@ -1,0 +1,51 @@
+// //import 'package:cloud_firesto/cloud_firestore.dart';
+// import 'order_model.dart';
+
+// class InvoiceModel {
+//   final String id;
+//   final String orderId;
+//   final String customerName;
+//   final double total;
+//   final String paymentMethod;
+//   final String paymentStatus;
+//   final Timestamp createdAt;
+//   final List<OrderItem> items;
+
+//   InvoiceModel({
+//     required this.id,
+//     required this.orderId,
+//     required this.customerName,
+//     required this.total,
+//     required this.paymentMethod,
+//     required this.paymentStatus,
+//     required this.createdAt,
+//     required this.items,
+//   });
+
+//   factory InvoiceModel.fromMap(Map<String, dynamic> data, String id) {
+//     return InvoiceModel(
+//       id: id,
+//       orderId: data['orderId'] ?? '',
+//       customerName: data['customerName'] ?? '',
+//       total: (data['total'] ?? 0).toDouble(),
+//       paymentMethod: data['paymentMethod'] ?? 'cash',
+//       paymentStatus: data['paymentStatus'] ?? 'pending',
+//       createdAt: data['createdAt'] ?? Timestamp.now(),
+//       items: (data['items'] as List? ?? [])
+//           .map((e) => OrderItem.fromMap(Map<String, dynamic>.from(e)))
+//           .toList(),
+//     );
+//   }
+
+//   Map<String, dynamic> toMap() {
+//     return {
+//       'orderId': orderId,
+//       'customerName': customerName,
+//       'total': total,
+//       'paymentMethod': paymentMethod,
+//       'paymentStatus': paymentStatus,
+//       'createdAt': createdAt,
+//       'items': items.map((e) => e.toMap()).toList(),
+//     };
+//   }
+// }
